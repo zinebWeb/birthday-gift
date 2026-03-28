@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Birthday Gift</title>
+
+<style>
+body {
+    margin: 0;
+    text-align: center;
+    background: linear-gradient(to right, #5f2c82, #49a09d);
+    color: white;
+    font-family: Arial;
+    overflow: hidden;
+}
+
+/* العنوان */
+h1 {
+    margin-top: 80px;
+    font-size: 50px;
+}
+
+/* الزر */
+label {
+    padding: 15px 35px;
+    font-size: 22px;
+    border-radius: 40px;
+    background: linear-gradient(45deg, #ff4b7d, #ff7eb3);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+label:hover {
+    transform: scale(1.1);
+}
+
+/* نخبي checkbox */
+#toggle {
+    display: none;
+}
+
+/* الرسالة */
+#message {
+    margin-top: 30px;
+    font-size: 26px;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+
+/* ملي تكليكي */
+#toggle:checked + #message {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 🎂 الكيك */
+.cake {
+    font-size: 80px;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* ✨ النجوم */
+.star {
+    position: absolute;
+    color: white;
+    animation: twinkle 2s infinite;
+}
+
+@keyframes twinkle {
+    0%,100% { opacity: 0.2; }
+    50% { opacity: 1; }
+}
+
+/* 🎈 البالونات */
+.balloon {
+    position: absolute;
+    font-size: 40px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(100vh); }
+    100% { transform: translateY(-100px); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<div class="cake">🎂</div>
+
+<br>
+
+<label for="toggle">🎁 Open Gift</label>
+<input type="checkbox" id="toggle">
+
+<div id="message">
+💖 Happy birthday dhch jaafar <br><br>
+✨ when you have time go up
+</div>
+
+<!-- 🎈 بالونات -->
+<div class="balloon" style="left:10%;">🎈</div>
+<div class="balloon" style="left:30%; animation-delay:2s;">🎈</div>
+<div class="balloon" style="left:70%; animation-delay:4s;">🎈</div>
+
+<!-- ✨ نجوم -->
+<div class="star" style="top:20%; left:20%;">✨</div>
+<div class="star" style="top:50%; left:60%;">✨</div>
+<div class="star" style="top:70%; left:40%;">✨</div>
+
+</body>
+</html>
